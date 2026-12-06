@@ -16,4 +16,4 @@ More about our XCT work: [FZ Jülich IET-1 microscopy](https://www.fz-juelich.de
 
 In my free time I build games.
 
-GitLab: [k.dzieciol](https://gitlab.com/k.dzieciol) · X: [@bjzenek](https://x.com/bjzenek)
+GitLab: [k.dzieciol](https://gitlab.com/k.dzieciol)
