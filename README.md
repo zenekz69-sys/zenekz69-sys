@@ -4,8 +4,6 @@ Scientist working on X-ray computed tomography (XCT) at Forschungszentrum Jülic
 
 ## Projects
 - **[XBlox](https://gitlab.com/k.dzieciol/xblox)**: a drag-and-drop sequence designer for Zeiss Xradia XCT scanners. It builds acquisition sequences from blocks (radiograms, tomograms, rotations, moves) with nested loops, and can trigger imaging from a Biologic potentiostat for operando experiments.
-- **[sharedendrites](https://jugit.fz-juelich.de/iek-9-functional-materials/sharedendrites)**: research code from my group at Jülich.
-- **X-ray spectra simulator** (in development)
 - **XCT data visualization and analysis tool** (in development)
 
 ## Publications
@@ -13,7 +11,5 @@ Scientist working on X-ray computed tomography (XCT) at Forschungszentrum Jülic
 - [Earlier article on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2589004223011744)
 
 More about our XCT work: [FZ Jülich IET-1 microscopy](https://www.fz-juelich.de/en/iet/iet-1/our-research/focus-topics/microscopy/xct)
-
-In my free time I build games.
 
 GitLab: [k.dzieciol](https://gitlab.com/k.dzieciol)
