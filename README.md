@@ -3,7 +3,7 @@
 Scientist working on X-ray computed tomography (XCT) at Forschungszentrum Jülich (IET-1, Fundamental Electrochemistry). I write software that automates and analyses X-ray imaging experiments, mostly operando studies of batteries.
 
 ## Projects
-- **[XBlox](https://gitlab.com/k.dzieciol/xblox)**: a drag-and-drop sequence designer for Zeiss Xradia XCT scanners. It builds acquisition sequences from blocks (radiograms, tomograms, rotations, moves) with nested loops, and can trigger imaging from a Biologic potentiostat for operando experiments.
+- **[XBlox](https://github.com/zenekz69-sys/xblox)**: a drag-and-drop sequence designer for Zeiss Xradia XCT scanners. It builds acquisition sequences from blocks (radiograms, tomograms, rotations, moves) with nested loops, and can trigger imaging from a Biologic potentiostat for operando experiments. (mirror on [GitLab](https://gitlab.com/k.dzieciol/xblox))
 - **XCT data visualization and analysis tool** (in development)
 
 ## Publications
